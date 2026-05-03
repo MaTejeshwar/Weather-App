@@ -2,8 +2,6 @@
 
 A beautiful, premium weather forecast application featuring dynamic aesthetics, automatic theme switching, glassmorphism design, and real-time accurate weather metrics from OpenWeatherMap.
 
-![Weather Aura](https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.x/svgs/solid/sun.svg)
-
 ## ✨ Features
 
 - **Modern Glassmorphism Design**: Sleek, vibrant, and interactive user interface.
