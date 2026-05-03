@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A beautiful and high-performance weather app with automatic dark mode and seamless dynamic styling." />
+  <title>Weather Aura - Premium Forecast</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <main class="container">
+    <header class="header">
+      <h1>🌤️ Weather Aura</h1>
+      <button id="darkToggle" class="theme-switch" aria-label="Toggle theme" title="Toggle theme">🌙</button>
+    </header>
+
+    <section class="search-box">
+      <div class="input-wrapper">
+        <input type="text" id="cityInput" placeholder="Search for a city..." autocomplete="off" autofocus />
+        <button onclick="getGeoWeather()" class="geo-btn" aria-label="Auto-detect location" title="Auto-detect location">🧭</button>
+      </div>
+      <button onclick="getWeather()" class="search-btn">Search</button>
+    </section>
+
+    <div id="recentSearches" class="recent-searches" style="display: none;"></div>
+
+    <div id="loading" style="display: none;">
+      <div class="uiverse-loader-wrapper">
+        <div class="loader">
+          <div class="text"><span>Loading</span></div>
+          <div class="text"><span>Loading</span></div>
+          <div class="text"><span>Loading</span></div>
+          <div class="text"><span>Loading</span></div>
+          <div class="text"><span>Loading</span></div>
+          <div class="text"><span>Loading</span></div>
+          <div class="text"><span>Loading</span></div>
+          <div class="text"><span>Loading</span></div>
+          <div class="text"><span>Loading</span></div>
+          <div class="line"></div>
+        </div>
+      </div>
+    </div>
+
+
+    <div id="result"></div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
